@@ -1,4 +1,4 @@
-git clone https://github.com/muzammilnawaz723-cmyk/1st-year-notes.git
+git clone https://github.com/muzamilnawaz723-cmyk/1st-year-notes.git
 cd 1st-year-notes
 
 ````
