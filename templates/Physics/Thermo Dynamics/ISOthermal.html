@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Notes: Isothermal Process</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #d35400; /* Matching the textbook header color style */
+            margin-top: 25px;
+            font-size: 1.4em;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .equation-box {
+            background-color: #ecf0f1;
+            border-left: 5px solid #2980b9;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Times New Roman', serif;
+            font-size: 1.2em;
+            text-align: center;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #c0392b;
+        }
+        .brain-teaser {
+            margin-top: 30px;
+            background-color: #e8f8f5;
+            border: 2px dashed #1abc9c;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .brain-teaser h3 {
+            color: #16a085;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Topic: Isothermal Process</h1>
+
+        <h2>1. Definition</h2>
+        <p>An <strong>isothermal process</strong> is a thermodynamic process which is carried out at a constant temperature. Throughout this process, the temperature of the system remains unchanged (<span class="highlight">&Delta;T = 0</span>).</p>
+
+        <h2>2. Condition (Boyle’s Law)</h2>
+        <p>Since the temperature is constant, <strong>Boyle’s Law</strong> is applicable to an ideal gas undergoing an isothermal change. The product of pressure and volume remains constant.</p>
+        
+        <div class="equation-box">
+            P<sub>1</sub> V<sub>1</sub> = P<sub>2</sub> V<sub>2</sub>
+        </div>
+        <ul>
+            <li>Where P<sub>1</sub>, V<sub>1</sub> are initial pressure and volume.</li>
+            <li>Where P<sub>2</sub>, V<sub>2</sub> are final pressure and volume.</li>
+        </ul>
+
+        <h2>3. Internal Energy in Isothermal Process</h2>
+        <p>For an ideal gas, there are no intermolecular forces, so the Potential Energy (P.E.) associated with molecules is zero. The internal energy depends only on its temperature.</p>
+        <ul>
+            <li>Since temperature (T) is constant, the internal energy (U) remains constant.</li>
+            <li>Therefore, the change in internal energy is zero:</li>
+        </ul>
+        <div class="equation-box">
+            &Delta;U = 0
+        </div>
+
+        <h2>4. Application of First Law of Thermodynamics</h2>
+        <p>According to the First Law of Thermodynamics: <em>Q = &Delta;U + W</em></p>
+        <p>Substituting &Delta;U = 0 for an isothermal process:</p>
+        <div class="equation-box">
+            Q = 0 + W <br>
+            <strong>Q = W</strong>
+        </div>
+        <p><strong>Conclusion:</strong></p>
+        <ul>
+            <li><strong>During Expansion:</strong> If the gas expands, it does external work (W). To keep the temperature constant, an amount of heat (Q) equal to the work done must be supplied to the gas.</li>
+            <li><strong>During Compression:</strong> Conversely, if the gas is compressed, work is done on the gas, and an equal amount of heat must be released to keep the temperature constant.</li>
+        </ul>
+
+        <h2>5. Graphical Representation (Isotherm)</h2>
+        <ul>
+            <li>The graph plotted between Pressure (P) on the y-axis and Volume (V) on the x-axis is a curve called an <strong>Isotherm</strong>.</li>
+            <li>The curve moves downwards, showing that as volume increases, pressure decreases (inverse relationship).</li>
+            <li><em>(Refer to Fig 6.7(a) in textbook).</em></li>
+        </ul>
+
+        <h2>6. Essential Condition</h2>
+        <p>For a process to be isothermal, the expansion or compression must take place <span class="highlight">slowly</span>.</p>
+        <p><strong>Reason:</strong> This slowness allows sufficient time for heat exchange to occur between the gas and the surroundings to maintain thermal equilibrium.</p>
+
+        <div class="brain-teaser">
+            <h3>🧠 Brain Teaser</h3>
+            <p><strong>Question:</strong> Why does the internal energy of an ideal gas remain constant during isothermal expansion?</p>
+            <p><strong>Answer:</strong> The internal energy of an ideal gas depends solely on its temperature. Since an isothermal process occurs at a constant temperature, the kinetic energy of the molecules does not change, and therefore, the total internal energy remains constant.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

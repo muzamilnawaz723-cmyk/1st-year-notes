@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Notes: Refrigerator</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff; /* Alice Blue background */
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2980b9; /* Strong Blue */
+            border-bottom: 3px solid #5dade2;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #16a085;
+            margin-top: 25px;
+            font-size: 1.4em;
+        }
+        p { margin-bottom: 15px; }
+        ul { margin-bottom: 15px; }
+        li { margin-bottom: 8px; }
+        .equation-box {
+            background-color: #eaf2f8;
+            border-left: 5px solid #2980b9;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Times New Roman', serif;
+            font-size: 1.2em;
+            text-align: center;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #c0392b;
+        }
+        .clausius-box {
+            background-color: #e8f8f5;
+            border: 1px dashed #1abc9c;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Topic: Refrigerator</h1>
+
+        <h2>1. Definition & Concept</h2>
+        <p>A <strong>refrigerator</strong> is a device which maintains the temperature of a body below that of its surroundings.</p>
+        <ul>
+            <li>It operates in a <strong>cyclic process</strong>.</li>
+            <li>It behaves as a <strong>heat engine operating in reverse</strong>.</li>
+            <li>Instead of producing work, work is done <em>on</em> the system to move heat.</li>
+        </ul>
+
+        <h2>2. Working Principle (Clausius Statement)</h2>
+        <p>A refrigerator works on the basis of the <strong>Clausius statement</strong> of the Second Law of Thermodynamics.</p>
+        <div class="clausius-box">
+            <strong>Process Flow:</strong>
+            <ul>
+                <li>Heat <strong>Q<sub>C</sub></strong> is drawn from the Low Temperature Reservoir (LTR) at temperature <em>T<sub>2</sub></em> (inside the fridge).</li>
+                <li>External Work <strong>W</strong> is done on the system by the compressor.</li>
+                <li>Heat <strong>Q<sub>H</sub></strong> is rejected to the High Temperature Reservoir (HTR) at temperature <em>T<sub>1</sub></em> (the room).</li>
+            </ul>
+        </div>
+
+        <h2>3. Energy Balance Equation</h2>
+        <p>The total heat rejected to the hot reservoir (Q<sub>H</sub>) is the sum of the heat absorbed and the work done:</p>
+        <div class="equation-box">
+            Q<sub>H</sub> = Q<sub>C</sub> + W
+        </div>
+        <p>Rearranging for Work:</p>
+        <div class="equation-box">
+            W = Q<sub>H</sub> - Q<sub>C</sub>
+        </div>
+
+        <h2>4. Coefficient of Performance (COP)</h2>
+        <p>The performance of a refrigerator is not measured by efficiency, but by the <strong>Coefficient of Performance (E)</strong>. The main purpose is to extract as much heat (Q<sub>C</sub>) as possible with as little work (W) as possible.</p>
+
+        <p><strong>Formula:</strong></p>
+        <div class="equation-box">
+            E = Output / Input = Q<sub>C</sub> / W
+        </div>
+        
+        <p>Substituting W = Q<sub>H</sub> - Q<sub>C</sub>:</p>
+        <div class="equation-box">
+            E = Q<sub>C</sub> / (Q<sub>H</sub> - Q<sub>C</sub>)
+        </div>
+
+        <p><strong>In Terms of Temperature:</strong></p>
+        <p>For an ideal reversible refrigerator (Carnot refrigerator), the heat transfer is proportional to absolute temperature:</p>
+        <div class="equation-box">
+            E = T<sub>2</sub> / (T<sub>1</sub> - T<sub>2</sub>)
+        </div>
+        <ul>
+            <li><strong>T<sub>1</sub>:</strong> Temperature of Hot Reservoir (Room).</li>
+            <li><strong>T<sub>2</sub>:</strong> Temperature of Cold Reservoir (Freezer).</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

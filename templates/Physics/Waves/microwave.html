@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Notes: Microwave Experiment</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f4f8;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+        .setup-box {
+            background-color: #e8f6f3;
+            border: 1px solid #1abc9c;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .step-card {
+            border: 1px solid #dcdde1;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        .highlight {
+            color: #e67e22;
+            font-weight: bold;
+        }
+        .theory-note {
+            background-color: #fff9db;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #f1c40f;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Microwave Experiment</h1>
+        <p>Microwaves are electromagnetic waves with wavelengths in the millimeter to centimeter range. They are ideal for laboratory experiments because their properties (reflection, interference, standing waves) can be measured on a convenient scale.</p>
+
+        <h2>1. Experimental Setup</h2>
+        <div class="setup-box">
+            <strong>Apparatus:</strong>
+            <ul>
+                <li><strong>Microwave Transmitter:</strong> Usually a Gunn diode that produces coherent microwaves.</li>
+                <li><strong>Microwave Receiver:</strong> Connected to a meter or a CRO to detect wave intensity.</li>
+                <li><strong>Metal Plates:</strong> Used for reflection or creating narrow slits.</li>
+                <li><strong>Probe:</strong> To find positions of maxima and minima.</li>
+            </ul>
+        </div>
+        
+
+        <h2>2. Demonstration of Standing Waves</h2>
+        <p>When a microwave transmitter faces a reflecting metal plate, the incident wave and the reflected wave overlap to form a <strong>standing wave</strong>.</p>
+        
+        
+
+        <div class="theory-note">
+            <strong>Observation:</strong> As you move the receiver between the transmitter and the plate, the meter shows alternating <span class="highlight">Maxima (Antinodes)</span> and <span class="highlight">Minima (Nodes)</span>.
+        </div>
+
+        <div class="step-card">
+            <strong>Calculating Wavelength (&lambda;):</strong>
+            <p>The distance between two consecutive nodes (minima) or antinodes (maxima) is exactly <strong>&lambda;/2</strong>.</p>
+            <p>If the distance between 5 consecutive nodes is 6 cm, then:</p>
+            <ul>
+                <li>Distance between 2 nodes = 6 / 4 = 1.5 cm</li>
+                <li>&lambda;/2 = 1.5 cm &rarr; <strong>&lambda; = 3.0 cm</strong></li>
+            </ul>
+        </div>
+
+        <h2>3. Interference Experiment (Young's Slit Equivalent)</h2>
+        <p>By placing two narrow slits in front of the transmitter, we can observe the <strong>Interference Pattern</strong> of microwaves.</p>
+        
+        
+
+        <ul>
+            <li><strong>Constructive Interference:</strong> Occurs when the path difference is an integral multiple of wavelength ($n\lambda$). The receiver detects a strong signal.</li>
+            <li><strong>Destructive Interference:</strong> Occurs when the path difference is $(n + 1/2)\lambda$. The receiver detects a weak or zero signal.</li>
+        </ul>
+
+        <h2>4. Key Properties Verified</h2>
+        <ol>
+            <li><strong>Reflection:</strong> Microwaves reflect off metal surfaces like light reflects off a mirror.</li>
+            <li><strong>Polarization:</strong> Microwaves are transverse waves and can be blocked by a metal grille if the grille lines are parallel to the electric field of the waves.</li>
+            <li><strong>Speed of Light:</strong> Since $c = f\lambda$, by measuring &lambda; in this experiment and knowing the frequency $f$ of the transmitter, we can calculate the speed of light.</li>
+        </ol>
+
+    </div>
+
+</body>
+</html>

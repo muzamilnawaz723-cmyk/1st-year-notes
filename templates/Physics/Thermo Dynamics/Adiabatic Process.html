@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Notes: Adiabatic Process</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #8e44ad; 
+            border-bottom: 3px solid #9b59b6;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #c0392b; 
+            margin-top: 25px;
+            font-size: 1.4em;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .equation-box {
+            background-color: #ecf0f1;
+            border-left: 5px solid #8e44ad;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Times New Roman', serif;
+            font-size: 1.2em;
+            text-align: center;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #d35400;
+        }
+        .example-box {
+            background-color: #f9ebea;
+            border: 1px solid #e6b0aa;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Topic: Adiabatic Process</h1>
+
+        <h2>1. Definition</h2>
+        <p>An <strong>adiabatic process</strong> is the one in which no heat enters or leaves the system.</p>
+        <div class="equation-box">
+            &Delta;Q = 0
+        </div>
+
+        <h2>2. Application of First Law of Thermodynamics</h2>
+        <p>According to the First Law of Thermodynamics, since &Delta;Q = 0:</p>
+        <div class="equation-box">
+            W = -&Delta;U
+        </div>
+        <p>This implies two cases:</p>
+        <ul>
+            <li><strong>Expansion (Work done by gas):</strong> If the gas expands and does external work, it is done at the expense of its internal energy. As a result, the internal energy decreases, and the <strong>temperature of the gas falls</strong>.</li>
+            <li><strong>Compression (Work done on gas):</strong> Conversely, if the gas is compressed, work is done on the gas. This causes the internal energy to increase, and the <strong>temperature of the gas rises</strong>.</li>
+        </ul>
+
+        <h2>3. Essential Condition</h2>
+        <p>For a process to be adiabatic, the expansion or compression must take place <span class="highlight">rapidly</span>.</p>
+        <p><strong>Reason:</strong> Rapid changes happen quickly enough that there is no time for heat to flow into or out of the system (e.g., inside an insulated cylinder).</p>
+
+        <h2>4. Examples of Adiabatic Changes</h2>
+        <div class="example-box">
+            <ol>
+                <li>The rapid escape of air from a burst tyre.</li>
+                <li>The rapid expansion and compression of air through which a sound wave is passing.</li>
+                <li>Cloud formation in the atmosphere.</li>
+            </ol>
+        </div>
+
+        <h2>5. Equation of State and Graph (Adiabat)</h2>
+        <p>As the temperature of the gas does not remain constant, the relationship between pressure and volume is given by:</p>
+        <div class="equation-box">
+            PV<sup>&gamma;</sup> = constant
+        </div>
+        <ul>
+            <li>Where <strong>&gamma;</strong> is the ratio of molar specific heat at constant pressure to molar specific heat at constant volume (&gamma; = C<sub>p</sub> / C<sub>v</sub>).</li>
+            <li>The curve representing an adiabatic process is called an <strong>Adiabat</strong>.</li>
+            <li><em>Note from Fig 6.7(b):</em> The Adiabat curve is steeper than the Isotherm curve.</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Notes: Heat Engine & Second Law</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #d35400; /* Burnt orange for Heat/Energy theme */
+            border-bottom: 3px solid #e67e22;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #27ae60;
+            margin-top: 25px;
+            font-size: 1.4em;
+        }
+        h3 {
+             color: #16a085;
+             margin-top: 20px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul, ol {
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .equation-box {
+            background-color: #ecf0f1;
+            border-left: 5px solid #d35400;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Times New Roman', serif;
+            font-size: 1.2em;
+            text-align: center;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #c0392b;
+        }
+        .note-box {
+            background-color: #fff3e0;
+            border: 1px solid #ffcc80;
+            padding: 15px;
+            border-radius: 5px;
+            font-style: italic;
+        }
+        .blue-box {
+             background-color: #eaf2f8;
+             border-left: 5px solid #3498db;
+             padding: 15px;
+             margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Topic: Heat Engine & Second Law of Thermodynamics</h1>
+
+        <h2>1. Heat Engine</h2>
+        <p>A <strong>heat engine</strong> converts some thermal energy into mechanical work.</p>
+        <ul>
+            <li><strong>Source of Energy:</strong> Usually comes from the burning of a fuel.</li>
+            <li><strong>Example:</strong> The earliest heat engine was the steam engine.</li>
+            <li><strong>Working Principle:</strong> It operates through a <em>cyclic process</em> where the working substance returns to its initial state. This means the change in internal energy is zero.</li>
+        </ul>
+        
+        <p><strong>Net Work Done:</strong> Since the internal energy change is zero in a cyclic process, the net work done equals the net heat absorbed:</p>
+        <div class="equation-box">
+            W = Q<sub>1</sub> - Q<sub>2</sub>
+        </div>
+        <ul>
+            <li><strong>Q<sub>1</sub>:</strong> Heat absorbed from a high-temperature source (Reservoir at T<sub>1</sub>).</li>
+            <li><strong>Q<sub>2</sub>:</strong> Heat expelled to a low-temperature sink (Reservoir at T<sub>2</sub>).</li>
+        </ul>
+        <div class="note-box">
+            <strong>Practical Efficiency:</strong> A petrol engine typically converts about 25% to 30% of heat energy into mechanical work.
+        </div>
+
+        <h2>2. Second Law of Thermodynamics</h2>
+        <p>The First Law of Thermodynamics tells us that heat and work are interconvertible but is silent on the <em>conditions</em> under which this conversion takes place. The Second Law addresses the direction of heat flow and the limits of conversion efficiency.</p>
+
+        <h3>Lord Kelvin's Statement</h3>
+        <div class="blue-box">
+            "It is impossible to devise a process which may convert heat, extracted from a single reservoir, entirely into work without leaving any change in the working system."
+        </div>
+        
+        <p><strong>Key Implications:</strong></p>
+        <ul>
+            <li>A single heat reservoir cannot power an engine indefinitely; a cold "sink" is required to expel excess heat.</li>
+            <li>Two bodies at different temperatures are essential for the conversion of heat into work.</li>
+            <li>We cannot utilize the vast heat content of oceans or the atmosphere because there is no reservoir at a lower temperature than them to reject heat to.</li>
+        </ul>
+
+        <h2>3. Schematic Representation</h2>
+        <p>According to the schematic (Fig 6.8), a heat engine consists of three main parts:</p>
+        <ol>
+            <li><strong>Hot Reservoir (Source) at T<sub>1</sub>:</strong> Supplies heat Q<sub>1</sub> to the engine.</li>
+            <li><strong>Working Substance (Engine):</strong> Performs mechanical Work W.</li>
+            <li><strong>Cold Reservoir (Sink) at T<sub>2</sub>:</strong> Absorbs rejected heat Q<sub>2</sub>.</li>
+        </ol>
+
+    </div>
+
+</body>
+</html>
